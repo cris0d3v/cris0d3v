@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./images/hero_images_cris0d3v_v3.jpg" alt="Cristian Martínez profile banner" width="100%">
+</p>
+
 <h1 align="center">Cristian Martínez</h1>
 
 <p align="center">
@@ -6,13 +10,27 @@
 
 <p align="center">
   <a href="https://github.com/cris0d3v">GitHub</a>
-  |
+  ·
   <a href="https://linkedin.com/in/cris0d3v">LinkedIn</a>
+  ·
+  <a href="#about-me">About Me</a>
+  ·
+  <a href="#technical-stack">Stack</a>
+  ·
+  <a href="#currently-learning">Learning</a>
+  ·
+  <a href="#projects">Projects</a>
+  ·
+  <a href="#ai--tooling">AI & Tooling</a>
+  ·
+  <a href="#education">Education</a>
+  ·
+  <a href="#languages">Languages</a>
 </p>
 
 ## About Me
 
-I build software for people who need systems to stop being messy. My work spans backend services, databases, and web or mobile interfaces, with a focus on internal tools and automation that reduce manual work.
+I build software for people who need systems to stop being messy. My work spans backend services, databases, and web, desktop, or mobile interfaces, with a focus on internal tools and automation that cut manual work.
 
 ## Technical Stack
 
@@ -35,11 +53,11 @@ Working through new languages, AWS services, and Kubernetes.
 
 ## Projects
 
-Explore my [public repositories](https://github.com/cris0d3v?tab=repositories) to see my projects and development work.
+Public repos and ongoing builds live in my [GitHub repositories](https://github.com/cris0d3v?tab=repositories).
 
 ## AI & Tooling
 
-I use AI assistants for research, implementation support, and debugging. I review generated code and remain responsible for architecture and technical decisions.
+I use AI assistants for research, implementation support, and debugging. I review generated code and own architecture and technical calls.
 
 **AI assistants:** GitHub Copilot, Cursor, Claude Code, OpenAI Codex.
 
