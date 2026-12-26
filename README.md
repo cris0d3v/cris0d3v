@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="./images/hero_images_cris0d3v_v3.jpg" alt="Cristian Martínez profile banner" width="100%">
-</p>
-
 <h1 align="center">Cristian Martínez</h1>
 
 <p align="center">
