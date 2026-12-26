@@ -13,6 +13,8 @@
   ·
   <a href="https://linkedin.com/in/cris0d3v">LinkedIn</a>
   ·
+  <a href="https://google.com">Portfolio</a>
+  ·
   <a href="#about-me">About Me</a>
   ·
   <a href="#technical-stack">Stack</a>
