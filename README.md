@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./images/cristian_banner_github.jpg" alt="Cristian Martínez profile banner" width="100%">
+  <img src="./images/cris0d3v_banner_github.jpg" alt="Cristian Martínez profile banner" width="100%">
 </p>
 
 <h1 align="center">Cristian Martínez</h1>
